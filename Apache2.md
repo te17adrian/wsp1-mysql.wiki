@@ -5,3 +5,9 @@
 * sudo service apache2 restart
 
 * localhost/~"användare"
+
+***
+info.php <?php phpinfo(); ?>
+
+sudo nano php7.2.conf
+
