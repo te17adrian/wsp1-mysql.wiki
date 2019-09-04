@@ -1,1 +1,0 @@
-create table test (id int unsigned auto_increment, primary key (id)) engine = innodb;
